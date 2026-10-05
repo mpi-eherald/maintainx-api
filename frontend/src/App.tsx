@@ -39,7 +39,6 @@ export default function App() {
       <div className="grid grid-cols-4 gap-2 m-2">
         {
           assets
-            .filter((asset: Asset) => asset.location == "E Bay North")
             .map((asset: Asset) => (
             <div className="
               border
